@@ -11,3 +11,8 @@ build/SFX_Analyzer.ini
 
 # Сгенерированная справка (собирается help/build-help.ps1)
 help/build/
+
+# x86 сборка
+build/x86/*.obj
+build/x86/*.res
+build/x86/*.pdb
