@@ -1,0 +1,43 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>Подсветка синтаксиса</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Подсветка синтаксиса</h1>
+<p class="lead">Что и каким цветом выделяется в конфигурации и манифесте.</p>
+
+<h2>Конфигурация</h2>
+<table>
+<tr><th>Элемент</th><th>Оформление</th></tr>
+<tr><td>Маркеры <code>;!@Install@!UTF-8!</code>, <code>;!@Install@!ANSI!</code>, <code>;!@InstallEnd@!</code></td><td>серый курсив, как комментарии</td></tr>
+<tr><td>Комментарии <code>;</code> и <code>#</code></td><td>серый курсив</td></tr>
+<tr><td>Известные параметры</td><td>синий полужирный</td></tr>
+<tr><td>Неизвестные параметры</td><td>красный</td></tr>
+<tr><td>Строки в кавычках</td><td>тёмно-синий</td></tr>
+<tr><td>Escape-последовательности <code>\\</code>, <code>\"</code>, <code>\n</code>, <code>\t</code></td><td>коричневый</td></tr>
+<tr><td>Переменные <code>%TEMP%</code>, <code>%%T</code>, <code>%1</code>, <code>%%X</code></td><td>оранжево-коричневый</td></tr>
+<tr><td>Ключи и переключатели <code>/S</code>, <code>/Q</code>, <code>-r</code></td><td>фиолетовый</td></tr>
+<tr><td>Ключевые слова CMD</td><td>красный</td></tr>
+<tr><td>Метки <code>:label</code></td><td>бирюзовый</td></tr>
+<tr><td>Числа</td><td>зелёный</td></tr>
+<tr><td>Операторы <code>|</code>, <code>&amp;&amp;</code>, <code>&gt;</code>, <code>&gt;&gt;</code></td><td>серый</td></tr>
+<tr><td>RTF внутри значений: группы <code>{}</code>, управляющие слова, <code>\'hh</code></td><td>фиолетовый и серый, hex — коричневый</td></tr>
+</table>
+
+<h2>Многострочные значения</h2>
+<p>Значение в кавычках может занимать несколько строк — так записаны тексты RTF у
+<code>BeginPrompt</code>, <code>FinishMessage</code>, <code>LicenseText</code>. Такое значение
+читается целиком и подсвечивается как одна строка: кавычка не обрывает разметку на первом переводе строки.</p>
+
+<h2>Команды внутри параметров</h2>
+<p>В <code>RunProgram</code>, <code>ExecuteOnLoad</code> и <code>PreExtract</code> дополнительно
+подсвечивается синтаксис командной строки: ключевые слова (<code>echo</code>, <code>if</code>,
+<code>for</code>, <code>start</code>, <code>reg</code>, <code>taskkill</code> и другие),
+метки, комментарии <code>::</code> и <code>rem</code>, переменные, ключи и операторы.</p>
+
+<h2>Манифест</h2>
+<p>XML-теги, атрибуты, значения, комментарии и объявления подсвечиваются отдельно.</p>
+
+<div class="note">Подсветка рассчитана на конфигурацию 7zSFX и не претендует на полный синтаксис cmd.exe.</div>
+
+<footer>SFX Analyzer 0.1 · CryptoNickSoft · справка</footer>
+</body></html>

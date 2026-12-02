@@ -1,0 +1,88 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html><head><meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</head><body>
+<object type="text/site properties">
+<param name="ImageType" value="Folder">
+</object>
+<ul>
+<li><object type="text/sitemap">
+<param name="Name" value="Обзор">
+</object>
+<ul>
+<li><object type="text/sitemap">
+<param name="Name" value="Введение">
+<param name="Local" value="index.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Быстрый старт">
+<param name="Local" value="start.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Окно программы">
+<param name="Local" value="window.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Вкладки">
+</object>
+<ul>
+<li><object type="text/sitemap">
+<param name="Name" value="Конфигурация">
+<param name="Local" value="config.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Параметры">
+<param name="Local" value="params.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Версия">
+<param name="Local" value="version.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Информация">
+<param name="Local" value="info.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Манифест">
+<param name="Local" value="manifest.html">
+</object>
+</ul>
+<li><object type="text/sitemap">
+<param name="Name" value="Подсветка синтаксиса">
+<param name="Local" value="highlight.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Предпросмотр RTF">
+<param name="Local" value="rtf.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Поиск">
+<param name="Local" value="find.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Горячие клавиши">
+<param name="Local" value="hotkeys.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Меню">
+<param name="Local" value="menu.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Настройки">
+<param name="Local" value="settings.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Командная строка">
+<param name="Local" value="cli.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="Ограничения">
+<param name="Local" value="limits.html">
+</object>
+<li><object type="text/sitemap">
+<param name="Name" value="О программе">
+<param name="Local" value="about.html">
+</object>
+</ul>
+</ul>
+</body></html>

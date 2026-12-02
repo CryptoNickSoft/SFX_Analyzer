@@ -1,0 +1,34 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=SFX_Analyzer.chm
+Contents file=help.hhc
+Index file=help.hhk
+Default Window=main
+Default topic=index.html
+Display compile progress=No
+Full-text search=Yes
+Language=0x419 Russian (Cyrillic)
+Title=SFX Analyzer — справка
+
+[WINDOWS]
+main="SFX Analyzer — справка","help.hhc","help.hhk","index.html","index.html",,,,,0x23520,,0x384e,,,,,,,,0
+
+[FILES]
+index.html
+start.html
+window.html
+config.html
+params.html
+version.html
+info.html
+manifest.html
+highlight.html
+rtf.html
+find.html
+hotkeys.html
+menu.html
+settings.html
+cli.html
+limits.html
+about.html
+style.css

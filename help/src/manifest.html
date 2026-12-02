@@ -1,0 +1,30 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>Вкладка «Манифест»</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Вкладка «Манифест»</h1>
+<p class="lead">Ресурс RT_MANIFEST открытого файла с подсветкой XML.</p>
+
+<h2>Что показывается</h2>
+<p>Программа читает ресурс манифеста (тип <code>RT_MANIFEST</code>, идентификатор 1 или 2) и выводит его XML.
+Подсвечиваются имена тегов, атрибуты, значения в кавычках, комментарии и объявления.
+Для 7zSFX-инсталлятора манифест обычно принадлежит SFX-модулю: там указаны версия Common Controls,
+уровень DPI и запрос прав администратора.</p>
+
+<h2>На что смотреть</h2>
+<table>
+<tr><th>Элемент</th><th>Значение</th></tr>
+<tr><td><code>requestedExecutionLevel</code></td><td><code>asInvoker</code> — без запроса прав; <code>requireAdministrator</code> — установщик требует повышения</td></tr>
+<tr><td><code>dependency / common-controls</code></td><td>Версия библиотеки элементов управления</td></tr>
+<tr><td><code>dpiAware / dpiAwareness</code></td><td>Режим масштабирования интерфейса</td></tr>
+<tr><td><code>supportedOS</code></td><td>Заявленная совместимость с версиями Windows</td></tr>
+</table>
+
+<h2>Если манифеста нет</h2>
+<p>Вкладка сообщает, что ресурс RT_MANIFEST в файле отсутствует. Это нормально для модулей,
+собранных без манифеста.</p>
+
+<div class="note">Текст манифеста доступен для выделения и копирования, как и конфигурация.</div>
+
+<footer>SFX Analyzer 0.1 · CryptoNickSoft · справка</footer>
+</body></html>

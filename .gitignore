@@ -1,0 +1,13 @@
+# Промежуточные файлы сборки
+build/*.obj
+build/*.res
+build/*.pdb
+build/*.ilk
+build/*.exp
+build/*.lib
+
+# Локальные настройки программы
+build/SFX_Analyzer.ini
+
+# Сгенерированная справка (собирается help/build-help.ps1)
+help/build/

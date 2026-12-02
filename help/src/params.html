@@ -1,0 +1,38 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>Вкладка «Параметры»</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Вкладка «Параметры»</h1>
+<p class="lead">Все ключи конфигурации в таблице, с описанием и разбором вариантов.</p>
+
+<h2>Колонки</h2>
+<table>
+<tr><th>Колонка</th><th>Содержимое</th></tr>
+<tr><td>Параметр</td><td>Имя ключа; известные имена выделены синим жирным, неизвестные — красным</td></tr>
+<tr><td>Значение</td><td>Значение как в конфигурации; многострочные значения показаны в одну строку</td></tr>
+<tr><td>Описание</td><td>Назначение параметра по справке модуля 7zSFX</td></tr>
+</table>
+
+<h2>Распознавание имён</h2>
+<ul>
+<li>Словарь содержит около ста имён из справки модуля: <code>AutoInstall</code>, <code>SetEnvironment</code>,
+<code>Shortcut</code>, <code>GUIFlags</code>, <code>OverwriteMode</code>, <code>Registry*</code>,
+<code>Portable*</code>, <code>Require*</code>, <code>License*</code>, диалоги распаковки и другие.</li>
+<li>Варианты с буквой или цифрой распознаются для любой литеры: <code>AutoInstallX</code>,
+<code>DeleteX</code>, <code>PreExtractX</code>, <code>ShortcutX</code>.</li>
+<li>Неизвестные имена и имена с другим регистром попадают в «Замечания» на вкладке «Информация»:
+модуль различает регистр, и такой параметр может не сработать.</li>
+</ul>
+
+<h2>Действия</h2>
+<table>
+<tr><th>Действие</th><th>Как</th></tr>
+<tr><td>Копировать значение в буфер обмена</td><td>двойной клик по строке или пункт «Копировать значение» контекстного меню</td></tr>
+<tr><td>Предпросмотр RTF</td><td>правый клик → «Предпросмотр RTF» для значений с разметкой RTF</td></tr>
+</table>
+
+<div class="note">Пункт «Предпросмотр RTF» доступен только для значений, которые действительно содержат RTF:
+<code>BeginPrompt</code>, <code>FinishMessage</code>, <code>LicenseText</code>, <code>ContentsText</code>.</div>
+
+<footer>SFX Analyzer 0.1 · CryptoNickSoft · справка</footer>
+</body></html>

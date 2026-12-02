@@ -1,0 +1,31 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>Командная строка</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Командная строка</h1>
+<p class="lead">Пакетный режим: выгрузка конфигурации без интерфейса.</p>
+
+<h2>Синтаксис</h2>
+<p><code>SFX_Analyzer.exe --dump=&lt;файл.exe&gt; [--out=&lt;конфигурация.txt&gt;]</code></p>
+
+<table>
+<tr><th>Ключ</th><th>Назначение</th></tr>
+<tr><td><code>--dump=…</code></td><td>Файл 7zSFX-инсталлятора для разбора</td></tr>
+<tr><td><code>--out=…</code></td><td>Куда записать конфигурацию; если ключ не указан, текст выводится в стандартный поток</td></tr>
+</table>
+
+<h2>Результат</h2>
+<ul>
+<li>конфигурация записывается в UTF-8;</li>
+<li>код возврата <code>0</code> — конфигурация прочитана;</li>
+<li>код возврата <code>3</code> — конфигурация не найдена.</li>
+</ul>
+
+<h2>Пример</h2>
+<p><code>SFX_Analyzer.exe --dump=setup.exe --out=setup.cfg.txt</code></p>
+
+<div class="note">Пакетный режим удобен для проверки сборок: конфигурацию можно сохранить и сравнить
+с шаблоном, не открывая окно программы.</div>
+
+<footer>SFX Analyzer 0.1 · CryptoNickSoft · справка</footer>
+</body></html>

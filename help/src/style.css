@@ -1,0 +1,17 @@
+body{font-family:"Segoe UI",Tahoma,sans-serif;font-size:10pt;color:#1c1c1c;background:#ffffff;margin:14px 18px 26px;line-height:1.45}
+h1{font-size:17pt;margin:0 0 2px;color:#0b3a66;font-weight:600}
+p.lead{color:#5b6470;margin:0 0 14px;font-size:9.5pt}
+h2{font-size:12.5pt;margin:20px 0 6px;color:#0b3a66;font-weight:600;border-bottom:1px solid #dfe6ee;padding-bottom:3px}
+h3{font-size:10.5pt;margin:14px 0 4px;color:#243040}
+p,li{margin:5px 0}
+ul,ol{margin:6px 0 6px 22px;padding:0}
+code,kbd{font-family:Consolas,"Courier New",monospace;font-size:9pt}
+code{background:#f2f4f7;padding:1px 4px;border-radius:3px;color:#123}
+kbd{background:#fafbfc;border:1px solid #d7dbe0;border-bottom-width:2px;border-radius:3px;padding:0 4px}
+table{border-collapse:collapse;margin:8px 0;width:100%}
+th,td{border:1px solid #d9dee5;padding:5px 8px;text-align:left;vertical-align:top;font-size:9.5pt}
+th{background:#eef2f7;font-weight:600}
+td:first-child{white-space:nowrap}
+.note{background:#f4f8fc;border-left:3px solid #4a7ab5;padding:8px 10px;margin:10px 0}
+.warn{background:#fdf6ef;border-left:3px solid #c58a3c;padding:8px 10px;margin:10px 0}
+footer{margin-top:22px;padding-top:8px;border-top:1px solid #e3e7ec;color:#98a0aa;font-size:8.5pt}

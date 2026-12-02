@@ -1,0 +1,36 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>О программе</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>О программе</h1>
+<p class="lead">SFX Analyzer 0.1 · CryptoNickSoft</p>
+
+<h2>Назначение</h2>
+<p>Разбор конфигурации собранных 7zSFX-инсталляторов: что записано в блоке между SFX-модулем
+и архивом 7z, какими параметрами управляется установка, каким модулем собран файл.</p>
+
+<h2>Что читает</h2>
+<ul>
+<li>блок между SFX-модулем и архивом 7z;</li>
+<li>маркеры <code>;!@Install@!UTF-8!</code> и <code>;!@Install@!ANSI!</code>;</li>
+<li>UTF-8, UTF-8 с BOM и ANSI (CP1251);</li>
+<li>параметры конфигурации и команды <code>RunProgram</code>, <code>ExecuteOnLoad</code>, <code>PreExtract</code>;</li>
+<li>ресурсы VERSIONINFO и RT_MANIFEST, заголовок PE, цифровую подпись.</li>
+</ul>
+
+<h2>Технические сведения</h2>
+<table>
+<tr><th>Свойство</th><th>Значение</th></tr>
+<tr><td>Исполняемый файл</td><td><code>SFX_Analyzer.exe</code>, x64</td></tr>
+<tr><td>Технологии</td><td>Чистый C++ и Win32 API, без Qt, MFC, .NET и внешних библиотек</td></tr>
+<tr><td>Сборка</td><td>Visual Studio Build Tools 2022, статический CRT, без внешних DLL</td></tr>
+<tr><td>Настройки</td><td><code>SFX_Analyzer.ini</code> рядом с исполняемым файлом</td></tr>
+<tr><td>Режим без интерфейса</td><td><code>--dump=&lt;файл.exe&gt; [--out=&lt;файл.txt&gt;]</code></td></tr>
+</table>
+
+<h2>Диалог «О программе»</h2>
+<p>В самой программе пункт <b>Справка → О программе</b> показывает краткую сводку:
+что читается, что подсвечивается, список горячих клавиш.</p>
+
+<footer>SFX Analyzer 0.1 · CryptoNickSoft · справка</footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>Настройки</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Настройки</h1>
+<p class="lead">Что программа запоминает между запусками.</p>
+
+<h2>Файл настроек</h2>
+<p>Параметры хранятся в <code>SFX_Analyzer.ini</code> рядом с исполняемым файлом.</p>
+
+<table>
+<tr><th>Секция</th><th>Ключ</th><th>Смысл</th></tr>
+<tr><td><code>[view]</code></td><td><code>rect</code></td><td>Положение и размер окна</td></tr>
+<tr><td><code>[view]</code></td><td><code>font</code></td><td>Размер шрифта в пунктах</td></tr>
+<tr><td><code>[view]</code></td><td><code>wrap</code></td><td>Перенос строк: <code>1</code> — включён, <code>0</code> — выключен</td></tr>
+</table>
+
+<h2>Что не сохраняется</h2>
+<ul>
+<li>последний открытый файл — программа всегда запускается без файла;</li>
+<li>позиция прокрутки и каретка;</li>
+<li>текст в строке поиска;</li>
+<li>содержимое вкладок — оно перечитывается из файла.</li>
+</ul>
+
+<h2>Сброс</h2>
+<p>Чтобы вернуть исходные настройки, закройте программу и удалите <code>SFX_Analyzer.ini</code>.
+При следующем запуске файл создастся заново с размерами по умолчанию.</p>
+
+<div class="note">Настройки пишутся при закрытии окна. Если программа завершилась аварийно, изменения последнего сеанса могут не сохраниться.</div>
+
+<footer>SFX Analyzer 0.1 · CryptoNickSoft · справка</footer>
+</body></html>
