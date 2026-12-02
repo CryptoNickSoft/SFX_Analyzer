@@ -12,7 +12,8 @@ SFX_Analyzer читает готовый 7zSFX-инсталлятор и пок�
 
 Готовый архив — в разделе [Releases](https://github.com/CryptoNickSoft/SFX_Analyzer/releases/latest):
 
-- `SFX_Analyzer_0.1_win64.zip` — программа `SFX_Analyzer.exe`, справка `SFX_Analyzer.chm` и этот README.
+- `SFX_Analyzer_0.1_win64.zip` — 64-битная программа `SFX_Analyzer.exe`, справка `SFX_Analyzer.chm` и этот README;
+- `SFX_Analyzer_0.1_win32.zip` — то же для 32-битной Windows.
 
 ![SFX_Analyzer](screenshots/main.png)
 
@@ -124,7 +125,7 @@ SFX_Analyzer читает готовый 7zSFX-инсталлятор и пок�
 build.cmd
 ```
 
-Результат: `build\SFX_Analyzer.exe` (x64, статический CRT, без внешних DLL).
+Результат: `build\SFX_Analyzer.exe` (x64) и `build\x86\SFX_Analyzer.exe` (x86), статический CRT, без внешних DLL.
 Исходник в UTF-8 без BOM, компилятор запускается с `/utf-8`.
 
 ## Проверка без интерфейса
@@ -154,6 +155,7 @@ SFX_Analyzer\
   src\app.rc          иконка и VERSIONINFO
   app.manifest        Common Controls 6.0, DPI aware
   build.cmd           сборка через cl.exe + rc.exe
-  build\              SFX_Analyzer.exe, объектные файлы
+  build\              SFX_Analyzer.exe (x64, .chm), промежуточные файлы
+  build\x86\          SFX_Analyzer.exe (x86)
   screenshots\        кадры интерфейса
 ```
