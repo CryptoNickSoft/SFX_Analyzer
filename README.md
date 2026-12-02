@@ -1,9 +1,20 @@
 # SFX_Analyzer — просмотр конфигурации 7zSFX-инсталляторов
 
+[![Последний релиз](https://img.shields.io/github/v/release/CryptoNickSoft/SFX_Analyzer?label=release&color=0b3a66)](https://github.com/CryptoNickSoft/SFX_Analyzer/releases/latest)
+[![Скачивания](https://img.shields.io/github/downloads/CryptoNickSoft/SFX_Analyzer/total?label=downloads&color=0b3a66)](https://github.com/CryptoNickSoft/SFX_Analyzer/releases)
+
 SFX_Analyzer читает готовый 7zSFX-инсталлятор и показывает конфигурацию, которая
 лежит внутри exe между SFX-модулем и архивом 7z. Чистый C++ / Win32 API,
 без Qt, MFC, .NET и без 7-Zip: архив не распаковывается, читается только
 текстовый блок конфигурации.
+
+## Скачать
+
+Готовый архив — в разделе [Releases](https://github.com/CryptoNickSoft/SFX_Analyzer/releases/latest):
+
+- `SFX_Analyzer_0.1_win64.zip` — программа, справка CHM и этот README;
+- `SFX_Analyzer.exe` — только программа, без установки;
+- `SFX_Analyzer.chm` — только справка.
 
 ![SFX_Analyzer](screenshots/main.png)
 
