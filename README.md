@@ -12,9 +12,7 @@ SFX_Analyzer читает готовый 7zSFX-инсталлятор и пок�
 
 Готовый архив — в разделе [Releases](https://github.com/CryptoNickSoft/SFX_Analyzer/releases/latest):
 
-- `SFX_Analyzer_0.1_win64.zip` — программа, справка CHM и этот README;
-- `SFX_Analyzer.exe` — только программа, без установки;
-- `SFX_Analyzer.chm` — только справка.
+- `SFX_Analyzer_0.1_win64.zip` — программа `SFX_Analyzer.exe`, справка `SFX_Analyzer.chm` и этот README.
 
 ![SFX_Analyzer](screenshots/main.png)
 
