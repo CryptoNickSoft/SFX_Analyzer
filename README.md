@@ -1,4 +1,4 @@
-# SFX_Analyzer — просмотр конфигурации 7zSFX-инсталляторов
+﻿# SFX_Analyzer — просмотр конфигурации 7zSFX-инсталляторов
 
 [![Последний релиз](https://img.shields.io/github/v/release/CryptoNickSoft/SFX_Analyzer?label=release&color=0b3a66)](https://github.com/CryptoNickSoft/SFX_Analyzer/releases/latest)
 [![Скачивания](https://img.shields.io/github/downloads/CryptoNickSoft/SFX_Analyzer/total?label=downloads&color=0b3a66)](https://github.com/CryptoNickSoft/SFX_Analyzer/releases)
@@ -158,3 +158,7 @@ SFX_Analyzer\
   build\x86\          SFX_Analyzer.exe (x86)
   screenshots\        кадры интерфейса
 ```
+
+## Лицензия
+
+Проект распространяется по лицензии MIT — см. [LICENSE](LICENSE).
